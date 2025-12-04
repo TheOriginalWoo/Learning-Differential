@@ -27,14 +27,13 @@ $\ddot d = -\mu\dot d - kd$
 **Equation flow**  
 loop:  
 
-$
-\begin{aligned}
-&1)\ddot x \ equation \\
-&2)\frac{d\dot x}{dx} = \frac{\ddot x}{\dot x} \\
-&3)\dot x = \dot x + \frac{d\dot x}{dx} . \dot x  \delta t \\
-&4)x = x + \dot x \delta t
-\end{aligned}
-$
+
+
+$1)\ddot x \ equation $  
+$2)\frac{d\dot x}{dx} = \frac{\ddot x}{\dot x}$  
+$3)\dot x = \dot x + \frac{d\dot x}{dx} . \dot x  \delta t$  
+$4)x = x + \dot x \delta t$  
+
 
 > note:  
 > x=d in here
@@ -45,6 +44,7 @@ $
 ![spring graph](spring%20weight%20simulation/Spring%20graph.png)
 
 **Video of simulation**
+> WIP
 
 ## 2) Population growth
 
@@ -53,63 +53,49 @@ Simulation of a growth of a population with respect to time
 **Differential equation**  
 $ \dot p = (1 - kp)p $
 > k: constant. k ended up becoming,   
-> $ 
-> \begin{aligned}
-> k = \frac{1}{p_{max}} 
-> \end{aligned}
-> $  
+> $k = \frac{1}{p_{max}}$  
 
 **Equation flow**  
 loop: 
-$ 
-\begin{aligned}
-&1)\dot p = (1 - kp)p \\
-&2)p = \dot p \delta t
-\end{aligned}
-$
+$1)\dot p = (1 - kp)p$
+$2)p = \dot p \delta t$
+
 
 ### Results  
 **Graph**   
 ![population growth graph](population%20growth/Population%20growth%20graph.PNG)
 > note  
-> $k = 10^{-3}$
+> $k = 10^{-3}$  
 
 ## 3) Three objects motion
 
 Simulation of three masses with an attractive force to each other
 
 **Differential equation**  
-$ 
-\begin{aligned}
-\ddot x = \frac{km}{\Delta x ^ 2}
-\end{aligned}
-$  
+
+$\ddot x = \frac{km}{\Delta x ^ 2}$    
 
 > k: constant
 
 **Equation flow**  
 loop:  
-$
-\begin{aligned}
-&1)\ddot x = \displaystyle\sum \frac{km_i}{\Delta x_i ^ 2} \\
-&2)\dot x = \ddot x \delta t \\
-&3)x = \dot x \delta t \\
-\end{aligned}
-$
+
+$1)\ddot x = \displaystyle\sum \frac{km_i}{\Delta x_i ^ 2}$  
+$2)\dot x = \ddot x \delta t$  
+$3)x = \dot x \delta t$  
+
 
 ## 4) Heat flow of a sheet  
 
 Simulates the changes of temperature over time of a sheet (2d plane).  
 
 **Differential equation**  
-$
-\begin{aligned}
-& \frac{\partial T}{\partial t} = \alpha \cdot \frac{d^2T}{{dx}^2}
-\end{aligned}
-$
+
+$\frac{\partial T}{\partial t} = \alpha \cdot \frac{d^2T}{{dx}^2}$  
+
 
 though in practice(a.k.a simulation), the following equation is used,  
-$T = T + \delta t \cdot \alpha \cdot \displaystyle\sum_{k=1}^4 (T_i - T$)  
+$T = T + \delta t \cdot \alpha \cdot \displaystyle\sum_{k=1}^4 (T_i - T)$    
 
 This simulation has no equation flow since all of the simulation is done through the above equation.
 
@@ -119,4 +105,5 @@ This simulation has no equation flow since all of the simulation is done through
 
 > note:  
 > i am aware that the video quality is dogshit. i am working on it
+
 
